@@ -1,0 +1,1 @@
+<img src="https://github.com/emyhubry29/Apprenticeship_Administrator/blob/master/wiki%20assets/persona_%C3%A9tudiante.png">
