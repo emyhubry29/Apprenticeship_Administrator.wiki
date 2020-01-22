@@ -12,7 +12,7 @@ Istudentpro est une application qui permet de personnaliser et gérer son planni
 
 Ces deux applications sont uniquement disponible en anglais et sur les plateformes web et mobile : Android, IOS, Windows et macOS.
 
-## Apprenticeship Administrator comme facilitateur des relations tripartites d'un stage ou d'une alternance
+## Apprenticeship Administrator comme plateforme coordinatrice des relations tripartites d'un stage ou d'une alternance
 * Elle est en français.
 * Il n'existe pas d'application dédiée aux étudiants en stage ou en alternance.
 * Outre le fait que ça soit un outil qui permet de gérer son planning et ses taches de travail, il permet de faciliter la communication direct avec son manager et son professeur.
